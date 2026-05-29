@@ -1,4 +1,5 @@
-Attendance & Input Automation Web App(vide code)
+# **Attendance & Input Automation Web App (vide coding)**
+
 A mobile-friendly web application designed to automate repetitive login and submission routines. The project utilizes a frontend user interface to act as a "remote control" for triggering automation workflows, focusing heavily on speed, convenience, and automation.
 
 🚀 Features
